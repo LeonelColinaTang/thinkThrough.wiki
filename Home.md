@@ -6,5 +6,8 @@ Welcome to the thinkThrough wiki!
 
 
 
-
 [Database Schema](https://github.com/leonel040792/thinkThrough/wiki/Database-Schema)
+
+
+[Sample State](https://github.com/leonel040792/thinkThrough/wiki/Sample-State)
+
