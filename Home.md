@@ -11,3 +11,4 @@ Welcome to the thinkThrough wiki!
 
 [Sample State](https://github.com/leonel040792/thinkThrough/wiki/Sample-State)
 
+[Frontend Routes and Components](https://github.com/leonel040792/thinkThrough/wiki/Frontend-Routes-and-Components)
